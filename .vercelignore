@@ -1,0 +1,8 @@
+brochers/
+backups/
+scripts/
+docs/
+data/import_backup/
+.git/
+node_modules/
+.next/

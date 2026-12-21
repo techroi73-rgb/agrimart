@@ -1,0 +1,348 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #0d9749;
+  --primary-dark: #097b3a;
+  --secondary: #f59e0b;
+  --text-dark: #1f2937;
+  --text-muted: #64748b;
+  --bg-light: #f8fafc;
+  --border-color: #e2e8f0;
+}
+
+html {
+  font-size: 16.5px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 17.5px;
+  }
+}
+
+html, body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol" !important;
+  color: #1f2937;
+  background-color: #ffffff;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+  text-rendering: optimizeLegibility;
+  letter-spacing: -0.011em;
+}
+
+button, a, [role="button"] {
+  touch-action: manipulation;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif !important;
+  letter-spacing: -0.02em;
+  color: #111827;
+}
+
+p, span, div, a, button, input, textarea, select, label {
+  font-family: inherit;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.agri-container {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .agri-container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .agri-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+.agri-btn-primary {
+  background-color: #0d9749;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.agri-btn-primary:hover {
+  background-color: #097b3a;
+}
+
+.agri-btn-secondary {
+  background-color: #f59e0b;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.agri-btn-secondary:hover {
+  background-color: #d97706;
+}
+
+.agri-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.agri-card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+}
+
+/* Continuous sliding marquee for institutes recognition */
+@keyframes continuousSlide {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-continuous-slide {
+  display: flex;
+  width: max-content;
+  animation: continuousSlide 28s linear infinite;
+  will-change: transform;
+}
+
+.animate-continuous-slide:hover {
+  animation-play-state: paused;
+}
+
+/* Premium Agrimart Design System Utilities */
+.bg-forest-deep {
+  background-color: #063B2A;
+}
+
+.bg-emerald-agri {
+  background-color: #087A43;
+}
+
+.bg-sage-soft {
+  background-color: #EFF5EA;
+}
+
+.bg-cream-warm {
+  background-color: #FAF8F1;
+}
+
+.text-charcoal-dark {
+  color: #17231D;
+}
+
+.bg-mesh-subtle {
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(8, 122, 67, 0.05) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(255, 196, 0, 0.04) 0px, transparent 50%);
+}
+
+.bg-mesh-forest {
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(54, 166, 91, 0.15) 0px, transparent 60%),
+    radial-gradient(at 100% 100%, rgba(255, 196, 0, 0.12) 0px, transparent 60%);
+}
+
+.shadow-bento {
+  box-shadow: 0 4px 20px -2px rgba(23, 35, 29, 0.05), 0 2px 6px -1px rgba(23, 35, 29, 0.02);
+}
+
+.shadow-bento-hover {
+  box-shadow: 0 16px 32px -4px rgba(6, 59, 42, 0.12), 0 4px 12px -2px rgba(6, 59, 42, 0.06);
+}
+
+/* Hide scrollbar for Chrome, Safari, Opera, Edge, Firefox */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes productSwitch {
+  0% {
+    opacity: 0.15;
+    transform: scale(0.93) translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-product-switch {
+  animation: productSwitch 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes nameFade {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-name-fade {
+  animation: nameFade 0.35s ease-out forwards;
+}
+
+@keyframes continuousSlide {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-awards-slide {
+  display: flex;
+  width: max-content;
+  animation: continuousSlide 32s linear infinite;
+  will-change: transform;
+}
+
+.animate-awards-slide:hover,
+.animate-awards-slide:focus-within {
+  animation-play-state: paused;
+}
+
+/* Smooth 3D image flip animation for product cards without a 2nd image */
+.product-image-flip {
+  transition: transform 0.65s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: scale(1.05);
+  transform-style: preserve-3d;
+  will-change: transform;
+  backface-visibility: visible;
+}
+
+@media (min-width: 640px) {
+  .product-image-flip {
+    transform: scale(1.1);
+  }
+}
+
+.group:hover .product-image-flip,
+.group:active .product-image-flip {
+  transform: rotateY(180deg) scale(1.05);
+}
+
+@media (min-width: 640px) {
+  .group:hover .product-image-flip,
+  .group:active .product-image-flip {
+    transform: rotateY(180deg) scale(1.1);
+  }
+}
+
+/* Mobile-First Safe Area & App Navigation Utilities */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pb-mobile-nav {
+  padding-bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 768px) {
+  .pb-mobile-nav {
+    padding-bottom: 0;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Cinematic Ken Burns Slow Zoom for Hero Slides */
+@keyframes heroKenBurns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.06) translate3d(0, -0.5%, 0);
+  }
+}
+
+.animate-hero-kenburns {
+  animation: heroKenBurns 7.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-kenburns,
+  .animate-awards-slide,
+  .animate-sheet-up {
+    animation: none !important;
+  }
+}
+
+/* Crisp native browser image rendering */
+img {
+  image-rendering: auto;
+}
+
+
